@@ -33,8 +33,8 @@ La aplicación de desarrollo se sirve en `http://localhost:4200/`.
 
 ## Publicación
 
-- URL de GitHub Pages configurada: <https://felipe-marulanda.github.io/Project-Dev-Portfolio/>
-- Repositorio: <https://github.com/Felipe-Marulanda/Project-Dev-Portfolio>
+- URL de GitHub Pages configurada: <https://felipe-marulanda.github.io/Portafolio/>
+- Repositorio: <https://github.com/Felipe-Marulanda/Portafolio>
 
 El workflow `.github/workflows/deploy.yml` ejecuta las pruebas, construye con el `base-href` del repositorio, publica el artefacto en GitHub Pages y verifica que la URL responda HTTP 200. La salida incluye `404.html` como fallback para las rutas de Angular.
 

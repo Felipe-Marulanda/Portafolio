@@ -9,8 +9,8 @@ export const PROJECTS: readonly Project[] = [
       'Catálogo digital de proyectos y perfil profesional, construido como una aplicación Angular accesible y preparada para GitHub Pages.',
     technologies: ['Angular', 'TypeScript', 'SCSS', 'GitHub Actions'],
     highlights: ['Diseño adaptable', 'Componentes standalone', 'Despliegue automatizado'],
-    repositoryUrl: 'https://github.com/Felipe-Marulanda/Project-Dev-Portfolio',
-    appUrl: 'https://felipe-marulanda.github.io/Project-Dev-Portfolio/',
+    repositoryUrl: 'https://github.com/Felipe-Marulanda/Portafolio',
+    appUrl: 'https://felipe-marulanda.github.io/Portafolio/',
   },
   {
     number: '02',
